@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane style="-fx-background-color: #f9f9f9;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mavenproject2.PrimaryController">
+
+    <!-- Panel izquierdo con lista de temas -->
+    <left>
+        <VBox alignment="TOP_CENTER" spacing="15" style="-fx-background-color: #e0e0e0;">
+            <padding>
+                <Insets bottom="15" left="10" right="10" top="15" />
+            </padding>
+            <ListView fx:id="temasList" prefWidth="220" style="-fx-font-size: 14px;" />
+        </VBox>
+    </left>
+
+    <!-- Panel central con contenido -->
+    <center>
+        <Label fx:id="contenidoLabel" style="-fx-font-size: 14px; -fx-text-fill: #333333; -fx-background-color: #ffffff; -fx-border-color: #cccccc; -fx-border-radius: 5px; -fx-background-radius: 5px;" text="Selecciona un tema de usabilidad..." wrapText="true">
+            <padding>
+                <Insets bottom="15" left="15" right="15" top="15" />
+            </padding>
+        </Label>
+    </center>
+
+</BorderPane>
